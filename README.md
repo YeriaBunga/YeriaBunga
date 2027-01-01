@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,100:1F3A5F&height=200&section=header&text=Yeria%20Yedija&fontSize=46&fontColor=D4AF6A&fontAlignY=38" width="100%" alt="Yeria Bunga"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1426,100:1F3A5F&height=200&section=header&text=Yeria%20Bunga&fontSize=46&fontColor=D4AF6A&fontAlignY=38" width="100%" alt="Yeria Bunga"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=24&duration=3000&pause=900&color=B08D47&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Aspiring+UI%2FUX+Designer;IT+%26+Big+Data+Analytics+Student" alt="Data Analyst and UI/UX Designer"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1426?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-B08D47?style=for-the-badge)](mailto:YOUR-EMAIL)
+[![Email](https://img.shields.io/badge/Email-B08D47?style=for-the-badge)](mailto:yeria.bunga.work@gmail.com)
 
 </div>
 
