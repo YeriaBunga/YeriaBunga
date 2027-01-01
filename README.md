@@ -1,52 +1,67 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A18CD1,100:FBC2EB&height=200&section=header&text=Yeria%20Yedija&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Yeria Yedija"/>
+# Yeria Yedija Juwita Sari Bunga
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=800&color=8E6CC9&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Aspiring+UI%2FUX+Designer;IT+%26+Big+Data+Analytics+Student" alt="Aspiring Data Analyst"/>
+### Data Analyst &nbsp;|&nbsp; UI/UX Designer
 
-</div>
+IT & Big Data Analytics · Calvin Institute of Technology, Jakarta
 
-## 🌷 About Me
-
-I'm an **IT & Big Data Analytics** student at **Calvin Institute of Technology, Jakarta**.
-I enjoy turning data into something people can understand and use, with a background in deep learning and UI/UX design.
-
-🔎 **Open to Data Analyst and UI/UX Design internships starting mid-2027**
-
-## 🏆 Highlight
-
-> **1st Place & Best Presentation**, scientific paper competition (team of 3)
-> Dual-stream deep learning to identify indications of illegal fishing and coral bleaching.
-
-## 🛠️ Toolbox
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-A18CD1?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-A18CD1?style=for-the-badge&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-A18CD1?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-A18CD1?style=for-the-badge)
-![Figma](https://img.shields.io/badge/Figma-E59BC8?style=for-the-badge&logo=figma&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML-E59BC8?style=for-the-badge&logo=html5&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-E59BC8?style=for-the-badge&logo=kotlin&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-1F3A5F?style=flat-square)](mailto:yeria.bunga.work@gmail.com)
 
 </div>
 
-## 📌 Featured Projects
+---
 
-| Project | What it is | Focus |
-|---|---|---|
-| 🌊 **Illegal Fishing & Coral Bleaching** | Award-winning scientific paper | Deep Learning |
-| ♻️ **Trash Classification** | Deep learning competition | Image Classification |
-| 🦺 **Safety Compliance App** | Construction app design, from ideation to user flow | UI/UX |
-| 🎨 **INVENTION 2026 Web Design** | Team competition: interface and code cleanup | Web |
+## Where data meets design
 
-## 📫 Let's Connect
+I like to understand **what the data says** and **what users need**, then turn both into something clear and usable.
+
+> Open to **Data Analyst** and **UI/UX Design** internships starting mid-2027.
+
+## Highlight
+
+### 1st Place and Best Presentation · Scientific Paper Competition
+Team of 3. Dual-stream deep learning to identify indications of illegal fishing and coral bleaching.
+
+## Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>Safety Compliance App</h4>
+App design for the construction sector, taken from ideation to user flow.<br><br>
+<code>UI/UX</code> <code>Figma</code>
+</td>
+<td width="50%" valign="top">
+<h4>Marine Deep Learning Research</h4>
+Award-winning paper on illegal fishing and coral bleaching.<br><br>
+<code>Deep Learning</code> <code>Research</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>Trash Classification</h4>
+Deep learning competition project.<br><br>
+<code>Deep Learning</code> <code>Classification</code>
+</td>
+<td width="50%" valign="top">
+<h4>INVENTION 2026 Web Design</h4>
+Team competition. Built the interface and cleaned up the code.<br><br>
+<code>Web Design</code> <code>Front End</code>
+</td>
+</tr>
+</table>
+
+## Toolkit
+
+**Data** &nbsp; Python · Pandas · SQL · Excel
+
+**Machine Learning** &nbsp; Data cleaning · Model testing · Cross-validation
+
+**Design and Development** &nbsp; Figma · Basic web · Kotlin (coursework)
+
+---
 
 <div align="center">
-
-[![Email](https://img.shields.io/badge/Email-E59BC8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yeria.bunga.work@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A18CD1,100:FBC2EB&height=100&section=footer" width="100%" alt=""/>
-
+<sub>Let's connect. I'm always glad to talk about data, design, and internship opportunities.</sub>
 </div>
